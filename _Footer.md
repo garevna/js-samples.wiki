@@ -1,0 +1,1 @@
+![](https://garevna.github.io/js-samples/images/js-ico.png)
