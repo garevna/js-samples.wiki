@@ -34,3 +34,5 @@ console.log ( "Bye", "baby", 25 )
 console.warn ( "Are you ready?" )
 console.error ( "It's wrong expression!" )
 ```
+
+## 🏠 [home](https://github.com/garevna/js-samples/blob/gh-pages/docs/js-02.md "Home")
