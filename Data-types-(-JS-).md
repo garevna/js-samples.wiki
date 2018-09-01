@@ -225,9 +225,9 @@ console.log ( sample )
 
         ✅ Object
 
-_____________________________________________________________________________
-[🔗 MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+
+## [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform)
 
 ***
 
-## 🏠 [home](https://github.com/garevna/js-samples/blob/gh-pages/docs/js-02.md "Home")
+[🔗 MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
