@@ -9,6 +9,8 @@
 
 🎓 [Типы данных JS](https://github.com/garevna/js-samples/wiki/Data-types-(-JS-))
 
+🎓 [Операторы присваивания](https://github.com/garevna/js-samples/wiki/Assignments)
+
 🎓 [Boolean](https://github.com/garevna/js-samples/wiki/Boolean)
 
 🎓 [Условные операторы](https://github.com/garevna/js-samples/wiki/Conditional-operators)
