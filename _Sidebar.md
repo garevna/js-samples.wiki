@@ -17,6 +17,8 @@
 
 🎓 [Свойство length](https://github.com/garevna/js-samples/wiki/length)
 
+🎓 [Оператор цикла for](https://github.com/garevna/js-samples/wiki/for)
+
 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform "открывайте в новой вкладке")
 
 💼 Homework
