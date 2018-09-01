@@ -13,8 +13,8 @@
 
 🎓 [Условные операторы](https://github.com/garevna/js-samples/wiki/Conditional-operators)
 
-🎓 [Инкремент](https://github.com/garevna/js-samples/wiki/)
+🎓 [Инкремент](https://github.com/garevna/js-samples/wiki/Increment)
 
-💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform)
+💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform "открывайте в новой вкладке")
 
 💼 Homework
