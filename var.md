@@ -47,7 +47,7 @@ var person = "Сергей",
 
 ⚠️ [Зарезервированные слова](https://www.w3schools.com/js/js_reserved.asp) не могут использоваться как имена переменных
 
-## 📖 Типы данных
+## 📖 Типы данных ( typeof )
 
 ### 📖 строка 
      ( 📌 тип данных: "string" )
@@ -203,6 +203,24 @@ students.persons [ 1 ]
 students.persons [ 1 ].name              // "Андриенко Михаил"
 students.persons [ 1 ].homeworks         // [ 5, 4, 7, 6, 8, 7, 7, 6, 8 ]
 students.persons [ 1 ].homeworks [ 0 ]   // 5
+```
+
+### 📖 null 
+
+     ( 📌 тип данных: "object" )
+
+⚠️ ```null``` может равняться только ```null``` или ( при нестрогом сравнении ) ```undefined```
+
+```javascript      
+null == null              // true
+null === null             // true
+null == undefined         // true
+null === undefined        // false
+null == 0                 // false
+null == NaN               // false
+null == false             // false
+null == ""                // false
+null == []                // false
 ```
 
 ## 📖 Динамическая типизация
