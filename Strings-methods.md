@@ -249,3 +249,4 @@ String.fromCharCode ( 123, 105, 125 )
 ***
 [🔗 MDN](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/String)
 
+## [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSew34gOiFVTzk3zRFNA6X7v9lN73OR7XP3duwE01LlIrJ_5Lg/viewform)
