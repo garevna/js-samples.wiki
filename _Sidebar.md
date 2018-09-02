@@ -7,11 +7,13 @@
 
 🎓 [Консоль браузера](https://github.com/garevna/js-samples/wiki/Developer-Tools)
 
-🎓 [Типы данных JS](https://github.com/garevna/js-samples/wiki/Data-types-(-JS-))
+🎓 [Переменные](https://github.com/garevna/js-samples/wiki/var)
+
+🎓 [Оператор typeof](https://github.com/garevna/js-samples/wiki/typeof)
 
 🎓 [Операторы присваивания](https://github.com/garevna/js-samples/wiki/Assignments)
 
-🎓 [Boolean](https://github.com/garevna/js-samples/wiki/Boolean)
+🎓 [Логические выражения](https://github.com/garevna/js-samples/wiki/Boolean)
 
 🎓 [Условные операторы](https://github.com/garevna/js-samples/wiki/Conditional-operators)
 
