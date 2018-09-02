@@ -247,6 +247,6 @@ String.fromCharCode ( 123, 105, 125 )
 > `вернет строку            "{i}"`
 
 ***
-[🔗 MDN](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/String)
+[🔗 MDN](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/String "Открывайте в новой вкладке")
 
-## [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSew34gOiFVTzk3zRFNA6X7v9lN73OR7XP3duwE01LlIrJ_5Lg/viewform)
+## [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSew34gOiFVTzk3zRFNA6X7v9lN73OR7XP3duwE01LlIrJ_5Lg/viewform "Открывайте в новой вкладке")
