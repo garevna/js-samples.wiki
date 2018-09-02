@@ -361,5 +361,8 @@ Infinity - Infinity  // NaN
 Infinity * Infinity  // Infinity
 Infinity + Infinity  // Infinity
 ```
+
+## [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSdBjeYayGRXNi8RfSH7vrPiMDBKDnr6dNs5S9GMF5-JE3DSyg/viewform)
+
 ***
 [🔗 w3schools](https://www.w3schools.com/jsref/jsref_infinity.asp)
