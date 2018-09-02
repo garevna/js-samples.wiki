@@ -33,6 +33,13 @@
 
 #### Занятие 3
 
-🎓 [Приведение типов](https://github.com/garevna/js-samples/wiki/UTF-8)
+🎓 [Приведение типов](https://github.com/garevna/js-samples/wiki/data-types-conversion)
+
+🎓 [Функции](https://github.com/garevna/js-samples/wiki/function)
+
+🎓 [Методы](https://github.com/garevna/js-samples/wiki/method)
+
+>💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSdBjeYayGRXNi8RfSH7vrPiMDBKDnr6dNs5S9GMF5-JE3DSyg/viewform "открывайте в новой вкладке")
+
 
 💼 Homework
