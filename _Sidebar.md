@@ -22,5 +22,9 @@
 >>##### 🎓 [Функции](https://github.com/garevna/js-samples/wiki/function)
 >>##### 🎓 [Методы](https://github.com/garevna/js-samples/wiki/method)
 >##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSdBjeYayGRXNi8RfSH7vrPiMDBKDnr6dNs5S9GMF5-JE3DSyg/viewform "открывайте в новой вкладке")
-
 ##### 💼 [Homework](https://github.com/garevna/js-samples/wiki/hw-03)
+***
+#### Занятие 4
+>>##### 🎓 [Методы строк](https://github.com/garevna/js-samples/wiki/Strings-methods)
+>##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSew34gOiFVTzk3zRFNA6X7v9lN73OR7XP3duwE01LlIrJ_5Lg/viewform "открывайте в новой вкладке")
+>>##### 🎓 [Методы массивов](https://github.com/garevna/js-samples/wiki/Array-methods)
