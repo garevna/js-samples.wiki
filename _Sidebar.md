@@ -1,45 +1,26 @@
 #### Занятие 1
-🎓 [Введение](https://github.com/garevna/js-samples/wiki)
-
-🎓 [Блок-схема алгоритма](https://github.com/garevna/js-samples/wiki/Block-diagram)
-
+>##### 🎓 [Введение](https://github.com/garevna/js-samples/wiki)
+>##### 🎓 [Блок-схема алгоритма](https://github.com/garevna/js-samples/wiki/Block-diagram)
+***
 #### Занятие 2
-
-🎓 [Консоль браузера](https://github.com/garevna/js-samples/wiki/Developer-Tools)
-
-🎓 [Переменные](https://github.com/garevna/js-samples/wiki/var)
-
-🎓 [Оператор typeof](https://github.com/garevna/js-samples/wiki/typeof)
-
-🎓 [Операторы присваивания](https://github.com/garevna/js-samples/wiki/Assignments)
-
->💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLScO1DQE9Wjqjd33GnLBdZgWixEaSexuUvsW5kYf6ePUxCPZuw/viewform "открывайте в новой вкладке")
-
-🎓 [Логические выражения](https://github.com/garevna/js-samples/wiki/Boolean)
-
-🎓 [Условные операторы](https://github.com/garevna/js-samples/wiki/Conditional-operators)
-
-🎓 [Инкремент](https://github.com/garevna/js-samples/wiki/Increment)
-
-🎓 [Свойство length](https://github.com/garevna/js-samples/wiki/length)
-
-🎓 [Оператор цикла for](https://github.com/garevna/js-samples/wiki/for)
-
-🎓 [UTF-8](https://github.com/garevna/js-samples/wiki/UTF-8)
-
->💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform "открывайте в новой вкладке")
-
-💼 [Homework](https://github.com/garevna/js-samples/wiki/hw-02)
-
+>>##### 🎓 [Консоль браузера](https://github.com/garevna/js-samples/wiki/Developer-Tools)
+>>##### 🎓 [Переменные](https://github.com/garevna/js-samples/wiki/var)
+>>##### 🎓 [Оператор typeof](https://github.com/garevna/js-samples/wiki/typeof)
+>>##### 🎓 [Операторы присваивания](https://github.com/garevna/js-samples/wiki/Assignments)
+>##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLScO1DQE9Wjqjd33GnLBdZgWixEaSexuUvsW5kYf6ePUxCPZuw/viewform "открывайте в новой вкладке")
+>>##### 🎓 [Логические выражения](https://github.com/garevna/js-samples/wiki/Boolean)
+>>##### 🎓 [Условные операторы](https://github.com/garevna/js-samples/wiki/Conditional-operators)
+>>##### 🎓 [Инкремент](https://github.com/garevna/js-samples/wiki/Increment)
+>>##### 🎓 [Свойство length](https://github.com/garevna/js-samples/wiki/length)
+>>##### 🎓 [Оператор цикла for](https://github.com/garevna/js-samples/wiki/for)
+>>##### 🎓 [UTF-8](https://github.com/garevna/js-samples/wiki/UTF-8)
+>##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform "открывайте в новой вкладке")
+##### 💼 [Homework](https://github.com/garevna/js-samples/wiki/hw-02)
+***
 #### Занятие 3
+>>##### 🎓 [Приведение типов](https://github.com/garevna/js-samples/wiki/data-types-conversion)
+>>##### 🎓 [Функции](https://github.com/garevna/js-samples/wiki/function)
+>>##### 🎓 [Методы](https://github.com/garevna/js-samples/wiki/method)
+>##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSdBjeYayGRXNi8RfSH7vrPiMDBKDnr6dNs5S9GMF5-JE3DSyg/viewform "открывайте в новой вкладке")
 
-🎓 [Приведение типов](https://github.com/garevna/js-samples/wiki/data-types-conversion)
-
-🎓 [Функции](https://github.com/garevna/js-samples/wiki/function)
-
-🎓 [Методы](https://github.com/garevna/js-samples/wiki/method)
-
->💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSdBjeYayGRXNi8RfSH7vrPiMDBKDnr6dNs5S9GMF5-JE3DSyg/viewform "открывайте в новой вкладке")
-
-
-💼 Homework
+##### 💼 [Homework](https://github.com/garevna/js-samples/wiki/hw-03)
