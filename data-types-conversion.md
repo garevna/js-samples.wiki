@@ -306,4 +306,60 @@ var y = !!x       // false
 ```javascript
 !![ ]      // вернет   true
 !!+[ ]     // вернет  false
+```
 
+## 📖 ```NaN```
+
+```NaN``` является свойством глобального объекта ( ```window``` )
+
+```NaN``` также является свойством встроенного объекта ( ```Number``` )
+
+⚠️ ```NaN``` не равен ничему, даже самому себе 
+
+```javascript
+NaN === NaN            // false
+NaN == NaN             // false
+NaN >= NaN             // false
+NaN <= NaN             // false
+```
+Для определения, является ли значением выражения ```NaN```, 
+
+можно использовать методы ```isNaN ()``` и ```Number.isNaN ()```
+
+Их действие не идентично
+
+```javascript
+isNaN ( "привет" )           //  true
+Number.isNaN ( "привет" )    //  false
+```
+⚠️ ```isNaN ()``` возвращает true, если после преобразования типа аргумента результат будет ```NaN```
+
+⚠️ ```Number.isNaN ()``` возвращает true, если аргумент имеет значение ```NaN``` ( приведения типа не происходит )
+
+## 📖 ```Infinity```
+
+    📌 Тип данных  number
+
+Значение, превышающее максимально возможное число с плавающей  запятой
+
+Максимально возможное число с плавающей  запятой: ```1.7976931348623157E+10308```
+
+Может быть отрицательным ( ```-Infinity``` )
+
+```Infinity``` может быть результатом деления на ноль отличного от нуля числа
+```javascript
+    1 / 0            //  Infinity
+```
+Однако:
+
+```javascript
+0 / Infinity         // NaN
+
+Infinity / Infinity  // NaN
+Infinity - Infinity  // NaN
+
+Infinity * Infinity  // Infinity
+Infinity + Infinity  // Infinity
+```
+***
+[🔗 w3schools](https://www.w3schools.com/jsref/jsref_infinity.asp)
