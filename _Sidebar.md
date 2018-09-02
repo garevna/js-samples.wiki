@@ -28,3 +28,4 @@
 >>##### 🎓 [Методы строк](https://github.com/garevna/js-samples/wiki/Strings-methods)
 >##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSew34gOiFVTzk3zRFNA6X7v9lN73OR7XP3duwE01LlIrJ_5Lg/viewform "открывайте в новой вкладке")
 >>##### 🎓 [Методы массивов](https://github.com/garevna/js-samples/wiki/Array-methods)
+>##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSe92DgUQdU74tDBUpZpBp-15AhMfYa8vSamEEN0vzpGHcpKPg/viewform "открывайте в новой вкладке")
