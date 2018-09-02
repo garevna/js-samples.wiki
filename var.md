@@ -237,3 +237,5 @@ console.log ( typeof x)    // в консоли будет    "string"
 >>#### и тип 
 
         ✅ Object
+
+## [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLScO1DQE9Wjqjd33GnLBdZgWixEaSexuUvsW5kYf6ePUxCPZuw/viewform)
