@@ -96,7 +96,24 @@ var z = x / y
         ✅ массивы
         ✅ null
 ```
-Специальное значение *null* означает "ничего"
+
+### 📖 null 
+
+>Специальное значение ```null``` означает "ничего"
+
+⚠️ ```null``` может равняться только ```null``` или ( при нестрогом сравнении ) ```undefined```
+
+```javascript      
+null == null              // true
+null === null             // true
+null == undefined         // true
+null === undefined        // false
+null == 0                 // false
+null == NaN               // false
+null == false             // false
+null == ""                // false
+null == []                // false
+```
 
 ## 📖 Массивы
 
@@ -154,6 +171,7 @@ console.log ( sample )
     // поскольку мы не присвоили переменной  sample  
     // никакого значения
 ```
+
 ***
 
 ## [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform)
