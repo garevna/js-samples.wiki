@@ -13,6 +13,8 @@
 
 🎓 [Операторы присваивания](https://github.com/garevna/js-samples/wiki/Assignments)
 
+>💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLScO1DQE9Wjqjd33GnLBdZgWixEaSexuUvsW5kYf6ePUxCPZuw/viewform "открывайте в новой вкладке")
+
 🎓 [Логические выражения](https://github.com/garevna/js-samples/wiki/Boolean)
 
 🎓 [Условные операторы](https://github.com/garevna/js-samples/wiki/Conditional-operators)
@@ -25,7 +27,7 @@
 
 🎓 [UTF-8](https://github.com/garevna/js-samples/wiki/UTF-8)
 
-💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform "открывайте в новой вкладке")
+>💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfjTMY7jF_kLLHzrE5bwhxOX7gUpbZ-M3mNv9fdFVvkf3K0Tg/viewform "открывайте в новой вкладке")
 
 #### Занятие 3
 
