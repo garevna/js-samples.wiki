@@ -31,3 +31,5 @@
 >##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSe92DgUQdU74tDBUpZpBp-15AhMfYa8vSamEEN0vzpGHcpKPg/viewform "открывайте в новой вкладке")
 >>##### 🎓 [Циклы while и do...while](https://github.com/garevna/js-samples/wiki/while)
 >##### 💼 [Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSfK5JxGB13fbuoZVr5Qo-m6oIeuRMl2sU8YmrXHUfJmAip6Qw/viewform "открывайте в новой вкладке")
+>>##### 🎓 [Циклы for...of и for...in](https://github.com/garevna/js-samples/wiki/for-of-and-for-in)
+>## [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLScZbQw-5lHrv7kaT-OWgygYagdGiF34uDmQ0NNM-qMF6AXuNw/viewform "открывайте в новой вкладке")
