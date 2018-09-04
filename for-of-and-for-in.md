@@ -182,11 +182,11 @@ for ( var x in iteratedArray ) {
 }
 ```
 в консоли:
-`
+```
    0  :  7
    1  :  8
    2  :  9
-`
+```
 ### 📖 `for ... in` со строками
 ```javascript
 iteratedString = "Котенок"
