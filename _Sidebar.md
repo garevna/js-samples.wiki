@@ -1,3 +1,5 @@
+## Основы программирования
+### [✋️ Перекличка](https://docs.google.com/forms/d/e/1FAIpQLSeNLyw2szKvsNyp4pHBzxySGKJHtB5bZKo_x76vTL5UCfwG2g/viewform)
 #### Занятие 1
 >##### 🎓 [Введение](https://github.com/garevna/js-samples/wiki)
 >##### 🎓 [Блок-схема алгоритма](https://github.com/garevna/js-samples/wiki/Block-diagram)
