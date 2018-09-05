@@ -40,3 +40,4 @@
 #### Занятие 5
 >>##### 🎓 [Объект function](https://github.com/garevna/js-samples/wiki/function-object)
 >##### [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSc1dKqyxEoSI9Z61KNtXPu7DUdIjFoNw7S_c-HDY8iCkmPonQ/viewform "открывайте в новой вкладке")
+##### [💼 Homework](https://github.com/garevna/js-samples/wiki/hw-05 "открывайте в новой вкладке")
