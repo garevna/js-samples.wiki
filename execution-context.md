@@ -19,9 +19,8 @@
 ![](https://github.com/garevna/js-samples/blob/master/pictures/stack.png)
 
 Верхним в этом стеке всегда будет `текущий контекст исполнения`
-[🔗 Видео](https://youtu.be/DpoKe-gg_Gs)
 
-☕️ 1
+### ☕️ 1
 ```javascript
 function first () {
     function second () {
@@ -74,3 +73,5 @@ first ()
 и т.д...
 
 ![](https://github.com/garevna/js-samples/blob/master/pictures/04.png)
+
+[🔗 Видео](https://youtu.be/DpoKe-gg_Gs)
