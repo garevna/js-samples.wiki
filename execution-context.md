@@ -339,3 +339,89 @@ first ()
 в области видимости second ):
 ```
 ![](https://github.com/garevna/js-samples/blob/master/pictures/10.png)
+
+## 📖 this
+
+Последним "ингредиентом" контекста исполнения функции является `this`
+
+Ключевое слово `this` является ссылкой на **контекст вызова** функции
+
+**Контекст вызова** - это **объект**
+
+Имя этого объекта стоит перед именем функции, и отделено от него точкой
+
+```javascript
+obj.getName ()
+```
+Для обычной функции контекстом вызова является глобальный объект `window`
+
+При вызове функций с глобальным контекстом указывать `window` перед именем функции не нужно - он подразумевается по умолчанию
+
+С помощью ключевого слова  `this`  мы можем получить доступ к свойствам объекта, который является контестом вызова функции
+
+### ☕ 1
+```javascript
+function func () {
+        console.log ( this )
+}
+```
+>Что произойдет при вызове функции  *func* () ?
+
+>В консоль будет выведен объект  `window`
+
+>Внутри  функции  *func* ()    `this`   указывает на объект  `window`
+
+### ☕ 2
+```javascript
+function func () {
+        child ()
+        function child () {
+                console.log ( 'child this: ', this )
+        }
+}
+
+func ()
+```
+>В консоль будет выведен объект window
+
+### ☕ 3
+
+Если же функция является методом объекта, то ее контекстом вызова будет этот объект
+```javascript
+var human = {
+        name: "Ivan",
+        say: function () {
+                console.log ( 'this: ', this )
+        }
+}
+
+human.say ()
+```
+>В консоль будет выведен объект  *human*
+
+### ☕ 4
+
+Теперь посмотрим на функцию как на объект
+```javascript
+function say () {
+        console.log ( 'function say: this: ', this )
+}
+function girl () {
+        console.log ( 'function girl: this: ', this )
+}
+```
+Добавим функции   girl   свойство   say:
+```javascript
+        girl.say = say
+```
+А теперь вызовем метод   say   функции   girl:
+```javascript
+        girl.say ()
+```
+и саму функцию   girl:
+```javascript
+        girl ()
+```
+![](https://raw.githubusercontent.com/garevna/js-samples/master/pictures/11.png)
+
+>Для метода *say* () функции *girl* контекстом вызова является функция *girl* ( объект )
