@@ -43,3 +43,5 @@
 >>##### 🎓 [Контекст исполнения](https://github.com/garevna/js-samples/wiki/execution-context)
 >##### [💼 Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSc1dKqyxEoSI9Z61KNtXPu7DUdIjFoNw7S_c-HDY8iCkmPonQ/viewform "открывайте в новой вкладке")
 ##### [💼 Homework](https://github.com/garevna/js-samples/wiki/hw-05 "открывайте в новой вкладке")
+#### Занятие 6
+>>##### 🎓 [Объекты](https://github.com/garevna/js-samples/wiki/objects)
