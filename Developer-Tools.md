@@ -4,13 +4,13 @@
 
 Далее мы будем выполнять много упражнений непосредственно в консоли браузера
 
-Консоль находится на вкладке ```Console``` в панели веб-разработчика
+Консоль находится на вкладке `Console` в панели веб-разработчика
 
 Как открыть панель веб-разработки:
 
-```Ctrl + Shift + I```   -   *Chrome*, *Firefox*, *Opera*
+`Ctrl + Shift + I`   -   *Chrome*, *Firefox*, *Opera*
 
-```F12```                     -   *IE*
+`F12`                     -   *IE*
 
 > В *Safari 5.1.7* все несколько сложнее
 
@@ -34,5 +34,3 @@ console.log ( "Bye", "baby", 25 )
 console.warn ( "Are you ready?" )
 console.error ( "It's wrong expression!" )
 ```
-
-## 🏠 [home](https://github.com/garevna/js-samples/blob/gh-pages/docs/js-02.md "Home")
