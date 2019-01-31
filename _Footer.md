@@ -1,1 +1,1 @@
-![](https://github.com/garevna/js-course/blob/master/images/a-level.png?raw=true)
+<img src="https://github.com/garevna/js-course/blob/master/images/a-level.png?raw=true" width="200"/>
