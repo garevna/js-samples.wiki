@@ -1,1 +1,1 @@
-![](https://garevna.github.io/js-samples/images/js-ico.png)
+![](https://github.com/garevna/js-course/blob/master/images/a-level.png?raw=true)
