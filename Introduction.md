@@ -1,4 +1,4 @@
-# [<img src="https://garevna.github.io/js-samples/images/google-slides-ico.png" height="30"/>](https://docs.google.com/presentation/d/e/2PACX-1vSpj71UvZmrwHsdtLFOrjXQJADTMosCPAoutK423NIhTR-LviXyhgvm-2z3S8QcyX5GCpHwWSnMPKCg/pub?start=true&loop=true&delayms=10000 "Просмотр презентации") Обзор концепций и языков программирования
+# [<img src="https://garevna.github.io/js-samples/images/google-slides-ico.png" height="30"/> Обзор концепций и языков программирования](https://docs.google.com/presentation/d/e/2PACX-1vSpj71UvZmrwHsdtLFOrjXQJADTMosCPAoutK423NIhTR-LviXyhgvm-2z3S8QcyX5GCpHwWSnMPKCg/pub?start=true&loop=true&delayms=10000 "Просмотр презентации") 
 
 
 ## :clipboard: Язык программирования
