@@ -1,7 +1,7 @@
-# 🎓 Обзор концепций и языков программирования
-[![](https://garevna.github.io/js-samples/images/google-slides-ico.png)](https://docs.google.com/presentation/d/e/2PACX-1vSpj71UvZmrwHsdtLFOrjXQJADTMosCPAoutK423NIhTR-LviXyhgvm-2z3S8QcyX5GCpHwWSnMPKCg/pub?start=true&loop=true&delayms=10000 "Просмотр презентации")
+# [<img src="https://garevna.github.io/js-samples/images/google-slides-ico.png" height="30"/>](https://docs.google.com/presentation/d/e/2PACX-1vSpj71UvZmrwHsdtLFOrjXQJADTMosCPAoutK423NIhTR-LviXyhgvm-2z3S8QcyX5GCpHwWSnMPKCg/pub?start=true&loop=true&delayms=10000 "Просмотр презентации") Обзор концепций и языков программирования
 
-## 📖 Язык программирования
+
+## :clipboard: Язык программирования
 
 Язык программирования - это система обозначений для абстрактного описания процесса вычислений
 
@@ -28,7 +28,7 @@
 
 *ключевые слова*: ```var, function, for, switch, if, while``` и т.д.
 
-## 📖 Архитектура процессора
+## :clipboard: Архитектура процессора
 
 Для программистов под **архитектурой процессора** подразумевается его способность 
 исполнять определенный набор машинных кодов
@@ -54,7 +54,7 @@
 Низкоуровневый язык программирования ( язык программирования низкого уровня ) — это язык, 
 близкий к программированию непосредственно в машинных кодах конкретного процессора
 
-## 📖 Машинные, машинно-ориентированные и машинно-независимые языки
+## :clipboard: Машинные, машинно-ориентированные и машинно-независимые языки
 
 Машинный язык - это язык машинных кодов
 
@@ -68,7 +68,7 @@
 Зависимость от платформы перекладывается на трансляторы, «переводящие» текст, 
 написанный на языке высокого уровня, в элементарные машинные команды
 
-## 📖 Парадигма
+## :clipboard: Парадигма
 
 Парадигма – совокупность идей и понятий, определяющих подход к программированию
 
@@ -123,7 +123,7 @@
 
 Пример языка логического программирования – ```Prolog```
 
-## 📖 ООП
+## :clipboard: ООП
 
 Объектно-ориентированное программирование
 
@@ -136,7 +136,7 @@
 В отличие от процедурной модели, ООП базируется не на функции, 
 а на объекте как на целостной системе
 
-## 📖 Компиляторы и интерпретаторы
+## :clipboard: Компиляторы и интерпретаторы
 
 **Транслятор** — это программа-переводчик, которая преобразует программу, написанную на языке высокого уровня, 
 в программу, состоящую из машинных команд
@@ -163,19 +163,14 @@
 
 ***
 
-# 📖 JavaScript
+# :clipboard: JavaScript
 
-### Мультипарадигмальный язык программирования
-[![](https://garevna.github.io/js-samples/images/google-slides-ico.png)](https://docs.google.com/presentation/d/e/2PACX-1vRlJKEbfaL0TBFgKlh-thWxPbddXsbt6_Ml1-aM1OmOAztVHxQ7pKpwqpoovLldfIZ1tmf3P5CLFLaX/pub?start=true&loop=true&delayms=15000 "Просмотр презентации")
+#### <img src="https://garevna.github.io/js-samples/images/google-slides-ico.png" height="30"/> [Мультипарадигмальный язык программирования](https://docs.google.com/presentation/d/e/2PACX-1vRlJKEbfaL0TBFgKlh-thWxPbddXsbt6_Ml1-aM1OmOAztVHxQ7pKpwqpoovLldfIZ1tmf3P5CLFLaX/pub?start=true&loop=true&delayms=15000 "Просмотр презентации")
 
 ***
 
 ## 📖 Дополнительный материал
 
-### Язык гипертекстовой разметки
+#### <img src="https://garevna.github.io/js-samples/images/google-slides-ico.png" height="20"/> [Язык гипертекстовой разметки](https://docs.google.com/presentation/d/e/2PACX-1vT9NDRlX0YBgJnG8mnfBWUN7amXuTu80kGWfPMwNPT0AgWLZUrL7IwntyHIo2Lp1o6h1HnF3gOZUETC/pub?start=true&loop=true&delayms=30000 "Просмотр презентации")
 
-[![](https://garevna.github.io/js-samples/images/google-slides-ico.png)](https://docs.google.com/presentation/d/e/2PACX-1vT9NDRlX0YBgJnG8mnfBWUN7amXuTu80kGWfPMwNPT0AgWLZUrL7IwntyHIo2Lp1o6h1HnF3gOZUETC/pub?start=true&loop=true&delayms=30000 "Просмотр презентации")
-
-### Всемирная паутина
-
-[![](https://garevna.github.io/js-samples/images/google-slides-ico.png)](https://docs.google.com/presentation/d/e/2PACX-1vQmHcWRjdwPwZbciTavoqSt8hJzjP8ifwx8ktGL5Cr72d66qAg9Y7tADq1n1UpP1iNRucheGd6ZeJmt/pub?start=true&loop=true&delayms=30000 "Просмотр презентации")
+#### <img src="https://garevna.github.io/js-samples/images/google-slides-ico.png" height="20"/> [Всемирная паутина](https://docs.google.com/presentation/d/e/2PACX-1vQmHcWRjdwPwZbciTavoqSt8hJzjP8ifwx8ktGL5Cr72d66qAg9Y7tADq1n1UpP1iNRucheGd6ZeJmt/pub?start=true&loop=true&delayms=30000 "Просмотр презентации")
