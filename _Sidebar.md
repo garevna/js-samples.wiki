@@ -4,7 +4,7 @@
 
 ###### [:raised_hand: `Перекличка`](https://docs.google.com/forms/d/e/1FAIpQLSeNLyw2szKvsNyp4pHBzxySGKJHtB5bZKo_x76vTL5UCfwG2g/viewform)
 
-##### [Регистрация ДЗ](https://docs.google.com/forms/d/e/1FAIpQLSewfQumqqS5wlzZ8ppZiO-vW9j3ZW_y8-7-7uE0oPtv_hnd0g/viewform)
+###### [:pushpin: `Регистрация ДЗ`](https://docs.google.com/forms/d/e/1FAIpQLSewfQumqqS5wlzZ8ppZiO-vW9j3ZW_y8-7-7uE0oPtv_hnd0g/viewform)
 
 ***
 
@@ -98,16 +98,16 @@
 
 ###### Занятие 13
 
-* [AJAX](https://docs.google.com/forms/d/e/1FAIpQLSeZJQz7soX6VhzzTgDhRkwknWbl7_NrmBG0nEPANZupPi2OjQ/viewform)
+* [`AJAX`](https://docs.google.com/forms/d/e/1FAIpQLSeZJQz7soX6VhzzTgDhRkwknWbl7_NrmBG0nEPANZupPi2OjQ/viewform)
 
 ###### Занятие 14
 
-* [Github](https://docs.google.com/forms/d/e/1FAIpQLSffFTq6uTQShj5ycHTdNZtPTG4aotVsT38kIde3o4Z4MlIR1w/viewform)
+* [`Github`](https://docs.google.com/forms/d/e/1FAIpQLSffFTq6uTQShj5ycHTdNZtPTG4aotVsT38kIde3o4Z4MlIR1w/viewform)
 
 ###### Занятие 15
 
-* Обсуждение финальных проектов
+* `Обсуждение финальных проектов`
 
 ###### Занятие 16
 
-* Защита финальных проектов
+* `Защита финальных проектов`
