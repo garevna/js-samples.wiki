@@ -71,6 +71,8 @@
 ###### Занятие 6
 
 * [`Объекты`](objects)
+* [:briefcase: `Упражнения`](https://docs.google.com/forms/d/e/1FAIpQLSdAyEOyJUQtOWsslxsGrPk6N_EWQLsiwb4PDh539SBEGg4zJg/viewform)
+* [:briefcase: `homework`](hw-06)
 
 ###### Занятие 7
 
