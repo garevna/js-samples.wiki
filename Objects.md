@@ -2,9 +2,9 @@
 
 * [`Конструктор`](#constructor)
 * [`Прототип`](#prototype)
-* [Создание объекта](#create_object")
+* [`Создание объекта`](#create_object")
 * [`Публичные и приватные свойства объекта`](#public_private)
-    * [Публичные свойства объекта](#public_property)
+    * [`Публичные свойства объекта`](#public_property)
     * [`Публичные методы объекта`](#public_method)
 * [`Собственные перечислимые свойства объекта`](#own_enumerable)
 * [`Инкапсуляция`](#encapsulation)
@@ -92,13 +92,13 @@ typeof  newData  // "object"
 
 | Метод | Описание |
 |-|-|
-| getDay () | вернет порядковый номер дня недели ( начиная с  0 - воскресенье ) |
-|  getFullYear () | вернет год |
-| getMonth () | вернет порядковый номер месяца ( начиная с  0 ) |
-| getDate () | вернет день месяца ( начиная с  1 ) |
-| getHours () | вернет час |
-| getMinutes () | вернет минуты |
-| getSeconds() | вернет секунды |
+| `getDay()` | `вернет порядковый номер дня недели ( начиная с  0 - воскресенье )` |
+| `getFullYear()` | `вернет год` |
+| `getMonth()` | `вернет порядковый номер месяца ( начиная с  0 )` |
+| `getDate()` | `вернет день месяца ( начиная с  1 )` |
+| `getHours()` | `вернет час` |
+| `getMinutes()` | `вернет минуты` |
+| `getSeconds()` | `вернет секунды` |
 
 ![](https://lh4.googleusercontent.com/EMuVsGqNc-XuyXjcxXSLQnptA23BBjLf5ytZ68smNLP71io3xny8zVs8TzZv2bcxp6hfXFFmGU4JSAJrtuqM-2rquVkjkG8_0Xer4HhZF4mqgIyGTcZqKl7JSwiH9fKDIk4CDqCG9qjG460)
 
