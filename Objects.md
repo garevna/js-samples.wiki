@@ -614,5 +614,5 @@ console.log ( myCase.content )
 
 ***
 
-| :link: https://developer.mozilla.org/ru/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript | :link: http://learn.javascript.ru/internal-external-interface |
-|-|-|
+| [**`MDN`**](https://developer.mozilla.org/ru/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript) |
+|-|
