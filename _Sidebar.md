@@ -74,41 +74,61 @@
 * [:briefcase: `Упражнения`](https://docs.google.com/forms/d/e/1FAIpQLSdAyEOyJUQtOWsslxsGrPk6N_EWQLsiwb4PDh539SBEGg4zJg/viewform)
 * [:briefcase: `homework`](hw-06)
 
+***
+
 ###### Занятие 7
 
 * [`Наследование`](https://docs.google.com/forms/d/e/1FAIpQLSfadJEml0o_QyXi6X5Rspdod4zHytmWuifGMA50Y4yTFDJh1A/viewform)
+
+***
 
 ###### Занятие 8
 
 * [`BOM & DOM`](https://docs.google.com/forms/d/e/1FAIpQLSfm0OlCWuAVSNP_2F1H4Bp9CwHeRYslJHArVGK6DPGXCBxV3Q/viewform)
 
+***
+
 ###### Занятие 9
 
 * [`Элементы форм`](https://docs.google.com/forms/d/e/1FAIpQLSflN5X3MXOp8fU0EisDlybLmToCazU1EsicQg508-Ej38FSyQ/viewform)
+
+***
 
 ###### Занятие 10
 
 * [`Таймеры. Замыкание. IIFE`](https://docs.google.com/forms/d/e/1FAIpQLSfc_0PBNBLrEk7wILQwLhduo_6m4F7Hchjpq-OkZDeuf5uA0A/viewform)
 
+***
+
 ###### Занятие 11
 
 * [`Таймеры. Рекурсия. valueOf`](https://docs.google.com/forms/d/e/1FAIpQLSdCL1p2e4yvT66IybKCjIotDMU_3tFO2E11M4sW4vZkro2ADw/viewform)
+
+***
 
 ###### Занятие 12
 
 * [`Методы итерирования массивов`](https://docs.google.com/forms/d/e/1FAIpQLSd6spxyiFN0biNmmVyagZl6GfDqQLU4Rr3lIYbpNnWL8g-wjQ/viewform)
 
+***
+
 ###### Занятие 13
 
 * [`AJAX`](https://docs.google.com/forms/d/e/1FAIpQLSeZJQz7soX6VhzzTgDhRkwknWbl7_NrmBG0nEPANZupPi2OjQ/viewform)
+
+***
 
 ###### Занятие 14
 
 * [`Github`](https://docs.google.com/forms/d/e/1FAIpQLSffFTq6uTQShj5ycHTdNZtPTG4aotVsT38kIde3o4Z4MlIR1w/viewform)
 
+***
+
 ###### Занятие 15
 
 * `Обсуждение финальных проектов`
+
+***
 
 ###### Занятие 16
 
