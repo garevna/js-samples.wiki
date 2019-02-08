@@ -121,6 +121,7 @@
 ###### Занятие 14
 
 * [`Github`](https://docs.google.com/forms/d/e/1FAIpQLSffFTq6uTQShj5ycHTdNZtPTG4aotVsT38kIde3o4Z4MlIR1w/viewform)
+* [:link: `Работа с Git`](https://tproger.ru/translations/beginner-git-cheatsheet/)
 
 ***
 
