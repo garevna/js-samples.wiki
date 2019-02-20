@@ -12,6 +12,7 @@
 
 * [`Введение`](introduction)
 * [`Блок-схема алгоритма`](Block-diagram)
+* [:briefcase: `Homework`](hw-01)
 
 ***
 
