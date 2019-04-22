@@ -79,7 +79,7 @@
 
 ###### Занятие 7
 
-* [`Модель наследования`](prototype-model]
+* [`Модель наследования`](prototype-model)
 * [`Наследство (prototype)`](prototype)
 * [`Конструктор`](constructor)
 * [`Ключевое слово this`](this)
