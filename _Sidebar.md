@@ -17,7 +17,7 @@ ________________________________________________________________________________
 * [`Блок-схема алгоритма`](Block-diagram)
 * [![hw-20] `Homework`](hw-01)
 
-***
+_________________________________________________________________________________________________________
 
 ###### Занятие 2
 
@@ -88,7 +88,7 @@ ________________________________________________________________________________
 * [`Ключевое слово this`](this)
 * [`Цепочка прототипов`](proto-chain)
 * [`Конструктор Object`](constructor-Object)
-* [![hw-30] Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSf-i0cr7AEXzSJrggqS1AgZz-OBW5ES-l_ntO1R4Q7XZqZaEw/viewform)
+* [![hw-20] Упражнения](https://docs.google.com/forms/d/e/1FAIpQLSf-i0cr7AEXzSJrggqS1AgZz-OBW5ES-l_ntO1R4Q7XZqZaEw/viewform)
 * [<sup>`Наследование (old)`</sup>](https://docs.google.com/forms/d/e/1FAIpQLSfadJEml0o_QyXi6X5Rspdod4zHytmWuifGMA50Y4yTFDJh1A/viewform)
 
 ____________________________________________________________________________________________________________________
