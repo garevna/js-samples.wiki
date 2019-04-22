@@ -84,6 +84,7 @@
 * [`Конструктор`](constructor)
 * [`Ключевое слово this`](this)
 * [`Цепочка прототипов`](proto-chain)
+* [`Конструктор Object`](constructor-Object)
 * [<sup>`Наследование (old)`</sup>](https://docs.google.com/forms/d/e/1FAIpQLSfadJEml0o_QyXi6X5Rspdod4zHytmWuifGMA50Y4yTFDJh1A/viewform)
 
 ***
