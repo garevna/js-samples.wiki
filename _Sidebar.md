@@ -83,7 +83,8 @@
 * [`Наследство (prototype)`](prototype)
 * [`Конструктор`](constructor)
 * [`Ключевое слово this`](this)
-* [`Наследование (old)`](https://docs.google.com/forms/d/e/1FAIpQLSfadJEml0o_QyXi6X5Rspdod4zHytmWuifGMA50Y4yTFDJh1A/viewform)
+* [`Цепочка прототипов`](proto-chain)
+* [<sup>`Наследование (old)`</sup>](https://docs.google.com/forms/d/e/1FAIpQLSfadJEml0o_QyXi6X5Rspdod4zHytmWuifGMA50Y4yTFDJh1A/viewform)
 
 ***
 
