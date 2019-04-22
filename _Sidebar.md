@@ -1,4 +1,5 @@
 [hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
+[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
 
 <img src="https://github.com/garevna/js-course/blob/master/images/js_cup-ico.png?raw=true" height="50"/>
 
@@ -132,7 +133,7 @@ ________________________________________________________________________________
 ###### Занятие 14
 
 * [`Github`](https://docs.google.com/forms/d/e/1FAIpQLSffFTq6uTQShj5ycHTdNZtPTG4aotVsT38kIde3o4Z4MlIR1w/viewform)
-* [:link: `Работа с Git`](https://tproger.ru/translations/beginner-git-cheatsheet/)
+* [![link-20] `Работа с Git`](https://tproger.ru/translations/beginner-git-cheatsheet/)
 
 ______________________________________________________________________________________________________________________
 
