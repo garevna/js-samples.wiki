@@ -79,7 +79,11 @@
 
 ###### Занятие 7
 
-* [`Наследование`](https://docs.google.com/forms/d/e/1FAIpQLSfadJEml0o_QyXi6X5Rspdod4zHytmWuifGMA50Y4yTFDJh1A/viewform)
+* [`Модель наследования`](prototype-model]
+* [`Наследство (prototype)`](prototype)
+* [`Конструктор`](constructor)
+* [`Ключевое слово this`](this)
+* [`Наследование (old)`](https://docs.google.com/forms/d/e/1FAIpQLSfadJEml0o_QyXi6X5Rspdod4zHytmWuifGMA50Y4yTFDJh1A/viewform)
 
 ***
 
