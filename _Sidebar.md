@@ -1,5 +1,5 @@
-[hw-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/briefcase-20.png
-[link-20]: https://raw.githubusercontent.com/garevna/a-level-js-lessons/master/ico/link-20.png
+[hw-20]: https://github.com/garevna/js-course/blob/master/ico/briefcase-20.png
+[link-20]: https://github.com/garevna/js-course/blob/master/ico/link-20.png
 
 <img src="https://github.com/garevna/js-course/blob/master/images/js_cup-ico.png?raw=true" height="50"/>
 
