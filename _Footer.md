@@ -1,1 +1,3 @@
-<img src="https://github.com/garevna/js-course/blob/master/images/a-level.png?raw=true" width="200"/>
+<img src="https://github.com/garevna/js-course/blob/master/images/astronaut.gif?raw=true" width="80"/>
+
+<sup><sup>&copy; Irina H. Fylyppova 2019</sup></sup>
